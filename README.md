@@ -152,7 +152,7 @@ That acquire/release pair **is** the protocol. No mutex. No `compare_exchange`. 
 
 When a side can't proceed, it spins with a `PAUSE` hint on x86 (or `sched_yield` elsewhere) instead of hammering the memory bus like it's got a personal grudge.
 
-## Benchmarks, and the number I refuse to print
+## Benchmarks, and the numbers that lie...
 
 ```sh
 make bench
